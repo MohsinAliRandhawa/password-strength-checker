@@ -36,3 +36,10 @@ A high-tech, interactive web application that evaluates password strength in rea
    ```bash
    npm run dev
    ```
+
+Then open the local URL Vite prints in your terminal.
+
+> Note: passwords are evaluated locally in your browser and are never sent to a server. Still, never test a real password you actually use on any website.
+
+## 👨‍💻 Author
+**Mohsin Ali Randhawa** — [GitHub](https://github.com/MohsinAliRandhawa) · [LinkedIn](https://www.linkedin.com/in/mohsinalirandhawa/)
