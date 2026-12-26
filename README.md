@@ -1,7 +1,5 @@
 # CyberGuard - Advanced Password Strength Checker 🛡️
 
-![CyberGuard Password Strength Checker](assets/password-strength-checker.png)
-
 A high-tech, interactive web application that evaluates password strength in real-time. Designed with a premium cyberpunk aesthetic, it calculates password entropy, estimates brute-force cracking time, and provides an automatic secure password generator.
 
 ## 🚀 Live Demo
